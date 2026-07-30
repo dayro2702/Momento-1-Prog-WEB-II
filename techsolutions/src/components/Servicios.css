@@ -1,0 +1,38 @@
+.servicios{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px;
+    gap:50px;
+}
+
+.texto{
+    width:45%;
+}
+
+.texto h2{
+    font-size:40px;
+    color:#1e3a8a;
+}
+
+.texto p{
+    margin:20px 0;
+    line-height:1.6;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.imagen img{
+    width:400px;
+}
